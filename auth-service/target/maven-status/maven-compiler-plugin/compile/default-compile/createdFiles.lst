@@ -1,0 +1,6 @@
+com\internshipfinder\auth\controller\AuthController.class
+com\internshipfinder\auth\dto\LoginRequest.class
+com\internshipfinder\auth\dto\RegisterRequest.class
+com\internshipfinder\auth\AuthServiceApplication.class
+com\internshipfinder\auth\model\User.class
+com\internshipfinder\auth\service\AuthService.class

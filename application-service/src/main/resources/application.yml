@@ -1,0 +1,31 @@
+server:
+  port: 9084
+
+spring:
+  application:
+    name: application-service
+  
+  datasource:
+    url: jdbc:postgresql://localhost:5432/internship_finder
+    username: internship_user
+    password: password123
+    driver-class-name: org.postgresql.Driver
+  
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

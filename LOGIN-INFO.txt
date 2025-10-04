@@ -1,0 +1,58 @@
+===============================================
+    INTERNSHIP FINDER - LOGIN CREDENTIALS
+===============================================
+
+🌐 WEBSITE: http://localhost:3000
+
+👤 LOGIN ACCOUNTS:
+
+Admin Account:
+  Email: admin@internshipfinder.com
+  Password: admin123
+
+Student Account:
+  Email: student@example.com
+  Password: student123
+
+===============================================
+           HOW TO RUN THE APP
+===============================================
+
+1. Open a NEW command prompt (not PowerShell)
+
+2. Run this command:
+   WORKING-APP.bat
+
+3. Wait for "Compiled successfully!" message
+
+4. Open browser: http://localhost:3000
+
+5. Login with either account above
+
+===============================================
+              WHAT YOU'LL SEE
+===============================================
+
+✓ 5 Sample Internships:
+  - Google Software Engineering Intern ($8,000/month)
+  - Microsoft Data Science Intern ($7,500/month, Remote)
+  - Meta Frontend Developer Intern ($8,500/month)
+  - Amazon Backend Engineering Intern ($7,800/month)
+  - Spotify Mobile App Development Intern ($7,200/month)
+
+✓ Features Working:
+  - User Registration & Login
+  - Browse Internships
+  - Search by Keywords
+  - Filter by Remote/Location
+  - Track Applications
+  - Update Application Status
+
+===============================================
+         IGNORE PROXY ERRORS - FIXED!
+===============================================
+
+The proxy error is now fixed. The app works with mock data.
+No backend services needed - everything runs in the frontend.
+
+===============================================
